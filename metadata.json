@@ -1,0 +1,6 @@
+{
+  "name": "AURELLE — The Art of Rarity",
+  "description": "An immersive digital jewellery exhibition exploring form, gemstones, craftsmanship, and a 100-piece curated archive of conceptual creations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
